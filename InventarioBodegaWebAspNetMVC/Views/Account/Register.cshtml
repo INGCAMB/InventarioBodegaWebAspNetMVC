@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Registro";
+}
+
+<h2>Crear cuenta</h2>
+
+<form method="post">
+    <label>Nombre completo</label>
+    <input name="nombre" class="form-control" />
+
+    <label>Email</label>
+    <input name="email" class="form-control" />
+
+    <label>Password</label>
+    <input name="password" type="password" class="form-control" />
+
+    <button class="btn btn-success mt-2">Registrar</button>
+
+    <p class="text-danger">@ViewBag.Error</p>
+</form>
